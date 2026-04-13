@@ -23,3 +23,6 @@
 /tp @s -60 113 366
 /gamemode spectator
 /gamemode survival
+/gamemode c
+/gamemode creative
+/kill

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "djkitty_mymod4:item/ligma"
+    "layer0": "mymod4:item/ligma"
   }
 }

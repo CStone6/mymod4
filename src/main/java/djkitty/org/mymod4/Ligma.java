@@ -19,32 +19,20 @@ public class Ligma extends Item {
 
     public ActionResult use(World world, PlayerEntity user, Hand hand) {
         user.playSound(Mymod4.BOMB_SOUND, 3.0F, 1F);
-        int numoftnt = 100;
+        int numoftnt = 2000;
+        float pitch = user.getPitch();
+        double pitch_rad = Math.toRadians(pitch);
 
-        for (int i = 1; i <= numoftnt+1; i++) {
-
-            TntEntity tnt = new TntEntity(
-                world,
-                user.getX(),
-                user.getY()+24,
-                user.getZ(),
-                user
-            );
+        for (int i = 0; i < numoftnt; i++) {
+            TntEntity tnt = new TntEntity(world, user.getX(), user.getY() + 24, user.getZ(), user);
             tnt.setFuse(40);
-
             tnt.setOnFire(true);
-            float pitch = user.getPitch();  // -90 to 90°
 
-            double thing = 360/numoftnt;
-
-            double yaw_rad = thing*(i+1);
-            double pitch_rad = Math.toRadians(pitch);
-
+            double yaw_rad = (2 * Math.PI / numoftnt) * i;  // evenly spaced radians
             double x = -Math.sin(yaw_rad) * Math.cos(pitch_rad);
-            double z = Math.cos(yaw_rad) * Math.cos(pitch_rad);
+            double z =  Math.cos(yaw_rad) * Math.cos(pitch_rad);
 
-            tnt.setVelocity(x/2, 0, z/2);
-
+            tnt.setVelocity(x / 2, 0, z / 2);
             world.spawnEntity(tnt);
         }
         user.swingHand(hand);
