@@ -19,15 +19,15 @@ import org.slf4j.LoggerFactory;
 import static net.minecraft.server.command.CommandManager.literal;
 
 public class Mymod4 implements ModInitializer {
-    public static final Logger LOGGER = LoggerFactory.getLogger("djkitty_mymod4");
+    public static final Logger LOGGER = LoggerFactory.getLogger("mymod4");
 
     public static final SoundEvent BOMB_SOUND = Registry.register(
             Registries.SOUND_EVENT,
-            Identifier.of("djkitty_mymod4", "bomb"),
-            SoundEvent.of(Identifier.of("djkitty_mymod4", "bomb"))
+            Identifier.of("mymod4", "bomb"),
+            SoundEvent.of(Identifier.of("mymod4", "bomb"))
     );
     public static final Ligma LIGMA = new Ligma(new Item.Settings()
-            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of("djkitty_mymod4", "ligma")))
+            .registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of("mymod4", "ligma")))
             .equippable(EquipmentSlot.CHEST)
             .rarity(Rarity.EPIC)
             .fireproof()
@@ -39,7 +39,7 @@ public class Mymod4 implements ModInitializer {
         LOGGER.info("logger works");
 
         Registry.register(Registries.ITEM,
-                Identifier.of("djkitty_mymod4", "ligma"), LIGMA);
+                Identifier.of("mymod4", "ligma"), LIGMA);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS)
                 .register(content -> {
