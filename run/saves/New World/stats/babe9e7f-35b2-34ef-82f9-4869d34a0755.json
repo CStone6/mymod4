@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1050,
+      "minecraft:walk_one_cm": 3528,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 140,
+      "minecraft:play_time": 1050,
+      "minecraft:damage_dealt": 35,
+      "minecraft:jump": 35,
+      "minecraft:time_since_death": 1050,
+      "minecraft:sprint_one_cm": 1073,
+      "minecraft:total_world_time": 1079,
+      "minecraft:fly_one_cm": 9160,
+      "minecraft:walk_on_water_one_cm": 75,
+      "minecraft:climb_one_cm": 165
+    },
+    "minecraft:killed": {
+      "minecraft:skeleton": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:bow": 1,
+      "minecraft:arrow": 2
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:slime": 2,
+      "minecraft:cow": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 109,
+      "minecraft:time_since_rest": 1118,
+      "minecraft:walk_one_cm": 258,
+      "minecraft:total_world_time": 1118,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 80044,
+      "minecraft:mob_kills": 3,
+      "minecraft:play_time": 1118,
+      "minecraft:jump": 13,
+      "minecraft:time_since_death": 1118,
+      "minecraft:drop": 19
+    },
+    "minecraft:dropped": {
+      "minecraft:dark_oak_sapling": 1,
+      "minecraft:leaf_litter": 18
+    }
+  },
+  "DataVersion": 4671
+}

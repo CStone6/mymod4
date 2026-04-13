@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1686,
+      "minecraft:walk_one_cm": 1200,
+      "minecraft:total_world_time": 3724,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 32699,
+      "minecraft:mob_kills": 4,
+      "minecraft:walk_on_water_one_cm": 674,
+      "minecraft:play_time": 1686,
+      "minecraft:jump": 25,
+      "minecraft:time_since_death": 1686
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 18,
+      "minecraft:dirt": 30,
+      "minecraft:oak_log": 2,
+      "minecraft:stick": 2,
+      "minecraft:cobblestone": 36,
+      "minecraft:sandstone": 23,
+      "minecraft:dark_oak_sapling": 1,
+      "minecraft:dark_oak_log": 8
+    },
+    "minecraft:killed": {
+      "minecraft:chicken": 2,
+      "minecraft:cow": 1,
+      "minecraft:frog": 1
+    }
+  },
+  "DataVersion": 4671
+}

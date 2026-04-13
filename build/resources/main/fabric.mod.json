@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "djkitty-mymod4",
+  "version": "1.0-SNAPSHOT",
+  "name": "mymod4",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mymod4/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "djkitty.org.mymod4.client.Mymod4DataGenerator"
+    ],
+    "client": [
+      "djkitty.org.mymod4.client.Mymod4Client"
+    ],
+    "main": [
+      "djkitty.org.mymod4.Mymod4"
+    ]
+  },
+  "mixins": [
+    "mymod4.mixins.json",
+    {
+      "config": "mymod4.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "fabric-api": "*",
+    "minecraft": "1.21.11"
+  }
+}

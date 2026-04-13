@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:zombie": 2,
+      "minecraft:skeleton": 3,
+      "minecraft:creeper": 1,
+      "minecraft:cow": 2,
+      "minecraft:frog": 5,
+      "minecraft:armadillo": 2,
+      "minecraft:spider": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1991,
+      "minecraft:walk_one_cm": 23,
+      "minecraft:total_world_time": 2403,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 62093,
+      "minecraft:mob_kills": 16,
+      "minecraft:crouch_one_cm": 8,
+      "minecraft:sneak_time": 122,
+      "minecraft:play_time": 1991,
+      "minecraft:jump": 2,
+      "minecraft:time_since_death": 1991
+    }
+  },
+  "DataVersion": 4671
+}

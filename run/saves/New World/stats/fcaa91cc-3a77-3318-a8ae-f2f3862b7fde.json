@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:stick": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 194,
+      "minecraft:walk_one_cm": 259,
+      "minecraft:total_world_time": 227,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 112,
+      "minecraft:play_time": 194,
+      "minecraft:time_since_death": 194
+    }
+  },
+  "DataVersion": 4671
+}

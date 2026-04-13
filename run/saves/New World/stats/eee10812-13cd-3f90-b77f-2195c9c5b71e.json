@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "djkitty_mymod4:ligma": 2
+    },
+    "minecraft:picked_up": {
+      "djkitty_mymod4:ligma": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 693,
+      "minecraft:walk_one_cm": 1160,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:play_time": 693,
+      "minecraft:damage_dealt": 225,
+      "minecraft:jump": 21,
+      "minecraft:time_since_death": 693,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 1526,
+      "minecraft:total_world_time": 693,
+      "minecraft:fly_one_cm": 488,
+      "minecraft:walk_on_water_one_cm": 547,
+      "minecraft:crouch_one_cm": 8,
+      "minecraft:sneak_time": 72,
+      "minecraft:climb_one_cm": 188
+    }
+  },
+  "DataVersion": 4671
+}

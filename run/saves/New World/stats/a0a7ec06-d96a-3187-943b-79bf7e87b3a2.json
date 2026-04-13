@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:chicken": 1,
+      "minecraft:frog": 1
+    },
+    "minecraft:dropped": {
+      "djkitty_mymod4:ligma": 1
+    },
+    "minecraft:picked_up": {
+      "djkitty_mymod4:ligma": 1,
+      "minecraft:feather": 2,
+      "minecraft:chicken": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 850,
+      "minecraft:walk_one_cm": 3374,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 850,
+      "minecraft:damage_dealt": 159,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 850,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 395,
+      "minecraft:total_world_time": 883,
+      "minecraft:fly_one_cm": 1141,
+      "minecraft:crouch_one_cm": 97,
+      "minecraft:sneak_time": 88,
+      "minecraft:climb_one_cm": 56
+    }
+  },
+  "DataVersion": 4671
+}

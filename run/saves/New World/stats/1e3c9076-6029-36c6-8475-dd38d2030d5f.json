@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 635,
+      "minecraft:walk_one_cm": 768,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 283,
+      "minecraft:play_time": 1524,
+      "minecraft:jump": 21,
+      "minecraft:time_since_death": 587,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 1560,
+      "minecraft:total_world_time": 1550,
+      "minecraft:fly_one_cm": 17917,
+      "minecraft:walk_on_water_one_cm": 93,
+      "minecraft:climb_one_cm": 105,
+      "minecraft:deaths": 1
+    },
+    "minecraft:killed": {
+      "minecraft:player": 1
+    },
+    "minecraft:dropped": {
+      "djkitty_mymod4:ligma": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:apple": 1,
+      "minecraft:dirt": 4,
+      "minecraft:oak_sapling": 8
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    }
+  },
+  "DataVersion": 4671
+}

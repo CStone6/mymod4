@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:dirt": 32
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 469,
+      "minecraft:walk_one_cm": 257,
+      "minecraft:total_world_time": 492,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1676,
+      "minecraft:crouch_one_cm": 2,
+      "minecraft:sneak_time": 16,
+      "minecraft:play_time": 469,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 469
+    }
+  },
+  "DataVersion": 4671
+}

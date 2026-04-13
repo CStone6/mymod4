@@ -1,0 +1,25 @@
+/hello
+/give Player499 djkitty_mymod4:ligma
+/kill
+/stop
+/give Player499 djkitty_mymod4:ligma
+/give Player760 djkitty_mymod4:ligma
+/hello
+/give Player601 djkitty_mymod4:ligma
+/time set
+/time set day
+/clear
+/give @a djkitty_mymod4:ligma 64
+/clear
+/give @a djkitty_mymod4:ligma 64
+/give @a djkitty_mymod4:ligma 640
+/clear
+/gamemode survival
+/gamemode creative
+/tick rate 10
+/tick rate 1
+/tick freeze
+/locate biome minecraft:plains
+/tp @s -60 113 366
+/gamemode spectator
+/gamemode survival

@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 847,
+      "minecraft:walk_one_cm": 1272,
+      "minecraft:total_world_time": 4217,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 15015,
+      "minecraft:mob_kills": 2,
+      "minecraft:sneak_time": 33,
+      "minecraft:play_time": 847,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 847
+    },
+    "minecraft:killed": {
+      "minecraft:chicken": 2
+    }
+  },
+  "DataVersion": 4671
+}

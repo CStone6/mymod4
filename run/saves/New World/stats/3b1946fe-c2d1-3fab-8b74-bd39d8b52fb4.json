@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "djkitty_mymod4:ligma": 4
+    },
+    "minecraft:picked_up": {
+      "djkitty_mymod4:ligma": 4
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 603,
+      "minecraft:time_since_rest": 10272,
+      "minecraft:walk_one_cm": 925,
+      "minecraft:total_world_time": 10896,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1650,
+      "minecraft:crouch_one_cm": 111,
+      "minecraft:sneak_time": 261,
+      "minecraft:play_time": 10272,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 10272,
+      "minecraft:drop": 4
+    }
+  },
+  "DataVersion": 4671
+}

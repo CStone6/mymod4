@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:chicken": 1,
+      "minecraft:squid": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 708,
+      "minecraft:walk_one_cm": 1236,
+      "minecraft:total_world_time": 752,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2225,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 708,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 708
+    }
+  },
+  "DataVersion": 4671
+}

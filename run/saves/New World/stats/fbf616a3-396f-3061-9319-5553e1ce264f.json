@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 187,
+      "minecraft:walk_one_cm": 237,
+      "minecraft:total_world_time": 187,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 187,
+      "minecraft:time_since_death": 187,
+      "minecraft:drop": 1
+    },
+    "minecraft:dropped": {
+      "djkitty_mymod4:ligma": 1
+    },
+    "minecraft:picked_up": {
+      "djkitty_mymod4:ligma": 1
+    }
+  },
+  "DataVersion": 4671
+}
